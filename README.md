@@ -15,3 +15,7 @@ Random scripts to help create art in Aseprite. Written using the
 Or, alternatively, do something like `cp {path to cloned repository}/*.lua {path to Aseprite script
 folder}`. This might fail (e.g., if the files already exist)  in which case you'll need to take
 additional steps or use additional flags.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
